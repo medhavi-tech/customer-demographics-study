@@ -1,0 +1,31 @@
+Customer_ID,Age_Group,Gender,City,Occupation,Monthly_Income_INR,Spending_Level
+1,18-25,Female,Delhi,Student,12000,Low
+2,26-35,Male,Mumbai,IT Professional,65000,Medium
+3,26-35,Female,Bengaluru,IT Professional,72000,High
+4,36-45,Male,Pune,Manager,90000,High
+5,18-25,Male,Kolkata,Student,15000,Low
+6,46-55,Female,Delhi,Business Owner,110000,High
+7,26-35,Male,Hyderabad,Engineer,70000,Medium
+8,36-45,Female,Mumbai,Manager,95000,High
+9,18-25,Female,Pune,Student,18000,Low
+10,26-35,Female,Kolkata,Designer,55000,Medium
+11,36-45,Male,Bengaluru,Engineer,78000,High
+12,46-55,Male,Hyderabad,Business Owner,125000,High
+13,26-35,Female,Delhi,Teacher,48000,Medium
+14,18-25,Male,Mumbai,Student,14000,Low
+15,56+,Female,Pune,Retired,35000,Medium
+16,36-45,Female,Kolkata,Doctor,105000,High
+17,26-35,Male,Delhi,Analyst,60000,Medium
+18,46-55,Female,Bengaluru,Manager,98000,High
+19,18-25,Female,Hyderabad,Student,16000,Low
+20,36-45,Male,Mumbai,Business Owner,115000,High
+21,26-35,Female,Pune,Engineer,68000,Medium
+22,46-55,Male,Delhi,Doctor,120000,High
+23,56+,Male,Kolkata,Retired,32000,Low
+24,18-25,Male,Bengaluru,Student,17000,Low
+25,36-45,Female,Hyderabad,Teacher,52000,Medium
+26,26-35,Male,Mumbai,Analyst,62000,Medium
+27,46-55,Female,Pune,Business Owner,108000,High
+28,36-45,Male,Delhi,Engineer,76000,High
+29,18-25,Female,Kolkata,Student,13000,Low
+30,56+,Female,Hyderabad,Retired,38000,Medium
